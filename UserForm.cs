@@ -1,0 +1,51 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.Data.SqlClient;
+using System.Configuration;
+using System.IO;
+
+namespace WindowsFormsApp3
+{
+    public partial class UserForm : Form
+    {
+        public UserForm()
+        {
+            InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            // Динамически определяем полный путь к файлу БД
+            string dbFullPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "DatabaseShop.mdf");
+
+            // Формируем строку подключения
+            string connectionString = $@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename={dbFullPath};Integrated Security=True;Connect Timeout=30";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+
+                conn.Open();
+                SqlCommand command = new SqlCommand("INSERT INTO Reviews (ID,Category,Grade,Review) values (@ID,@Category,@Grade,@Review)");
+                command.Connection = conn;
+                command.Parameters.AddWithValue("ID", textBoxUseName.Text);
+                command.Parameters.AddWithValue("Grade", comboBoxGrade.Text);
+                command.Parameters.AddWithValue("Category", comboBoxCategory.Text);
+                command.Parameters.AddWithValue("Review", textBoxReview.Text);
+                command.ExecuteNonQuery();
+            }
+
+
+            MessageBox.Show("Отзыв Сохранён");
+
+            Application.OpenForms["Form1"].Show();
+            this.Close();
+        }
+    }
+}
