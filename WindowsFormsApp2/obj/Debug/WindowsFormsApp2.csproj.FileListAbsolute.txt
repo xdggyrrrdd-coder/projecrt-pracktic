@@ -12,3 +12,19 @@ C:\Users\nikita\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\Windows
 C:\Users\nikita\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
 C:\Users\nikita\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form2.resources
 C:\Users\nikita\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form3.resources
+C:\Users\nikita\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form4.resources
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\bin\Debug\Database1.mdf
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\bin\Debug\Database1_log.ldf
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form1.resources
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form2.resources
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form3.resources
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form4.resources
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\nikita\Desktop\Версии практики\2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
